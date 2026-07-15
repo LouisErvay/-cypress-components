@@ -15,7 +15,7 @@ context('Actions', () => {
     it('smart tag should disappear when stopping to hover over the div with the text "See more"', () => {
         cy.get('[cy-data="cypress-smart-tag"]').trigger('mouseover')
         cy.get('[cy-data="cypress-smart-tag-content"]').should('be.visible')
-        cy.get('[cy-data="cypress-smart-tag"]').trigger('mouseleave')
+        cy.get('[cy-data="cypress-smart-tag-title"]').trigger('mouseover')
         cy.get('[cy-data="cypress-smart-tag-content"]').should('not.be.visible')
     })
     
